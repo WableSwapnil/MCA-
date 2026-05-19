@@ -55,7 +55,7 @@ form.addEventListener("submit", async (event) => {
     timestamp: new Date().toISOString(),
     name: formData.get("name").trim(),
     email: formData.get("email").trim(),
-    mobile: `${formData.get("countryCode")} ${formData.get("mobile").trim()}`,
+    mobile: `'${formData.get("countryCode")} ${formData.get("mobile").trim()}`,
     state: formData.get("state"),
     city: formData.get("city"),
     passingYear: formData.get("passingYear"),

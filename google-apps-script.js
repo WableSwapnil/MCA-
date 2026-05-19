@@ -8,7 +8,7 @@ function doPost(e) {
     new Date(),
     data.name || "",
     data.email || "",
-    data.mobile || "",
+    asSheetText(data.mobile),
     data.state || "",
     data.city || "",
     data.passingYear || "",
@@ -19,6 +19,15 @@ function doPost(e) {
   return ContentService
     .createTextOutput(JSON.stringify({ status: "success" }))
     .setMimeType(ContentService.MimeType.JSON);
+}
+
+function asSheetText(value) {
+  if (!value) {
+    return "";
+  }
+
+  const text = String(value);
+  return text.startsWith("'") ? text : `'${text}`;
 }
 
 function getSheet() {
