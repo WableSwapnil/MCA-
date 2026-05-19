@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ITM Skills University MCA Admissions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand-lockup" href="#top" aria-label="ITM Skills University">
+        <img src="assets/itm-skills-university.png" alt="ITM Skills University" />
+      </a>
+      <div class="anniversary">
+        <strong>35</strong>
+        <span>Years of<br />excellence in<br />education</span>
+      </div>
+      <div class="program-pill">
+        <span></span>
+        MCA - School of FutureTech
+        <em>Batch 2026-28</em>
+      </div>
+      <a class="sft-mark" href="#top" aria-label="School of FutureTech">
+        <img src="assets/sft-logo.png" alt="School of FutureTech" />
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <div class="eyebrow">MCA · Batch 2026-28 · Admissions Open</div>
+          <h1>India's AI-First <span>MCA</span></h1>
+          <h2>Where Talent Meets Technology</h2>
+
+          <ul class="benefits">
+            <li>MCA in <u>AI &amp; Gen AI</u> | <u>Data Science</u> | <u>Cybersecurity</u></li>
+            <li><u>MacBook</u> Included for Every Student</li>
+            <li>6-Month Paid Industry <u>Internship</u></li>
+            <li>Global Immersion to <u>Dubai</u></li>
+            <li>Up to <u>₹1 Crore</u> Seed Funding</li>
+            <li><u>100%</u> Placement Assistance - Up to <u>₹16 LPA</u></li>
+          </ul>
+
+        </div>
+
+        <aside class="enquiry-card" id="enquire">
+          <div class="form-heading">
+            <h3>Enquire Now</h3>
+            <p>Share your details - our team will reach out shortly.</p>
+          </div>
+
+          <form id="enquiryForm" novalidate>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Enter Your Full Name *" autocomplete="name" required />
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="Enter Your Email *" autocomplete="email" required />
+            </label>
+
+            <label>
+              <span>Mobile Number</span>
+              <div class="phone-field">
+                <select name="countryCode" aria-label="Country code">
+                  <option value="+91">+91</option>
+                </select>
+                <input type="tel" name="mobile" placeholder="Enter Your Mobile Number *" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" required />
+              </div>
+            </label>
+
+            <div class="field-grid">
+              <label>
+                <span>State</span>
+                <select name="state" id="stateSelect" required>
+                  <option value="">Select State</option>
+                </select>
+              </label>
+
+              <label>
+                <span>City</span>
+                <select name="city" id="citySelect" required disabled>
+                  <option value="">Select City</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              <span>Passing Year</span>
+              <select name="passingYear" required>
+                <option value="">Select Passing Year</option>
+                <option>2024</option>
+                <option>2025</option>
+                <option>2026</option>
+                <option>2027</option>
+                <option>2028</option>
+              </select>
+            </label>
+
+            <label class="consent">
+              <input type="checkbox" name="consent" checked required />
+              <span>I agree to receive information &amp; accept T&amp;C</span>
+            </label>
+
+            <button type="submit" class="submit-btn">Submit</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </aside>
+      </section>
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
